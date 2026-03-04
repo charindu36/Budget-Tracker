@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Budget Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="header">Budget Tracker</div>
+    <div class="main">
+      <div class="container">
+        <div class="topbar">
+          <p class="text">Your current balance</p>
+          <p class="holder_amount">
+            <span id="currency">$</span>
+            <span id="balance">1000</span>
+          </p>
+        </div>
+        <div class="form">
+          <p>Add Transaction</p>
+          <div class="form-control">
+            <label for="name">Name</label>
+            <input type="text" name="name" id="name" />
+          </div>
+          <div class="form-control">
+            <label for="radio">Type</label>
+            <div class="radio">
+              <input type="radio" name="type" id="income" checked />
+              <label for="income">Income</label>
+            </div>
+            <div class="radio">
+              <input type="radio" name="type" id="expense" />
+              <label for="expense">Expense</label>
+            </div>
+          </div>
+          <div class="form-control">
+            <label for="amount">Amount</label>
+            <input type="number" name="amount" id="amount" />
+          </div>
+          <button class="btn" id="save">Save Transaction</button>
+          <button class="btn" id="cancel">Cancel</button>
+        </div>
+        <p class="heading">Transaction List :</p>
+        <ul id="list_of_transaction">
+          <!-- <li class="transaction income">
+            <p>income sample</p>
+            <div class="right_side">
+              <p>$300</p>
+              <button><i class="fa-solid fa-pen-to-square"></i></button>
+              <button><i class="fa-solid fa-trash"></i></button>
+            </div>
+          </li>
+          <li class="transaction expense">
+            <p>expense sample</p>
+            <div class="right_side">
+              <p>$300</p>
+              <button><i class="fa-solid fa-pen-to-square"></i></button>
+              <button><i class="fa-solid fa-trash"></i></button>
+            </div>
+          </li> -->
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>&copy;2026 Budget Tracker</p>
+    </div>
+    <script src="script.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"
+      integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+  </body>
+</html>

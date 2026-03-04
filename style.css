@@ -1,0 +1,133 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:wght@200;300;400;500;600&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap");
+:root {
+  --primary-color: #1abd72;
+  --secondary-color: #ccc;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lato", Helvetica, sans-serif;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8fafc;
+}
+.header,
+.footer {
+  font-family: "Red Hat Display", sans-serif;
+  background-color: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.header {
+  font-size: 2rem;
+}
+.main {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.topbar {
+  background-color: #f59e0b;
+  color: white;
+  padding: 20px;
+  min-width: 300px;
+}
+.text {
+  color: #eee;
+  font-size: 0.8rem;
+  margin-bottom: 2px;
+}
+.holder_amount {
+  font-size: 2rem;
+}
+.form {
+  background-color: #ccc;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.form p {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+label,
+input {
+  display: block;
+}
+input {
+  padding: 5px 10px;
+}
+.form-control {
+  display: flex;
+  gap: 5px;
+  flex-direction: space-between;
+  align-items: center;
+}
+.radio {
+  display: flex;
+  align-items: center;
+}
+button {
+  outline: none;
+  border: none;
+  background: none;
+}
+.btn {
+  display: block;
+  width: 100%;
+  background-color: #1abd72;
+  color: white;
+  padding: 10px;
+  font-size: 1.2rem;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: #095744;
+}
+.heading {
+  margin: 10px 0;
+}
+ul {
+  list-style-type: none;
+}
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  color: white;
+  margin: 5px 0;
+}
+.income {
+  background-color: #16a34a;
+}
+.expense {
+  background-color: #dc2626;
+}
+.right_side {
+  display: flex;
+  gap: 8px;
+}
+.right_side button {
+  color: white;
+  cursor: pointer;
+}
+.right_side button:hover {
+  color: rgb(0, 0, 0);
+  transition: all 0.3s ease-in-out;
+}
+#cancel {
+  background-color: #e5415e;
+  display: none;
+}
+#cancel:hover {
+  background-color: #ff6b6b;
+}
